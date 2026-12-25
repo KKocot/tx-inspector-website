@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /* ============================================================
- * FONTS — Geist (from npm: geist package)
+ * FONTS — Geist (self-hosted: public/fonts)
  * ============================================================ */
 @font-face {
   font-family: "Geist";
