@@ -845,7 +845,7 @@ Patrz sekcja 6.5. `prefers-reduced-motion: reduce` eliminuje WSZYSTKIE animacje.
 
 - **Framework**: Astro 6.x (static output, juz skonfigurowany)
 - **Styling**: Tailwind CSS 4.x via `@tailwindcss/vite` (juz skonfigurowany)
-- **Fonts**: geist npm package (juz zainstalowany, font-face w global.css)
+- **Fonts**: Geist + Geist Mono self-hosted w `public/fonts` (woff2, `@font-face` w global.css)
 - **Icons**: Lucide -- kopiuj SVG inline, NIE instaluj `lucide-astro` ani `lucide` jako dependency. Pobierz SVG z https://lucide.dev i wklej do komponentow.
 - **Animations**: Vanilla CSS keyframes + IntersectionObserver (vanilla JS, `<script>` tag w Layout.astro)
 - **Zero dodatkowych pakietow** -- wszystko co potrzebne jest juz w package.json
